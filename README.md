@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Aachal Sharma. Robotics researcher / mobile manipulation / agentic AI.">
+  <img src="assets/hero.svg" width="100%" alt="Aachal Sharma. Agentic robotics / mobile manipulation / world models.">
 </p>
 
 <p align="center">
@@ -9,6 +9,14 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/aachal-sharma-3622ba213//"><img src="assets/link-1.svg" width="48%" alt="LinkedIn Aachal Sharma"></a>
   <a href="https://github.com/Aachal-Sharma"><img src="assets/link-2.svg" width="48%" alt="GitHub @Aachal-Sharma"></a>
+</p>
+
+<p align="center">
+  <img src="assets/agent-loop.svg" width="100%" alt="Agent loop: perceive, reason, plan, act, learn.">
+</p>
+
+<p align="center">
+  <img src="assets/exploring.svg" width="100%" alt="Currently exploring: vision-language models, world models, LLM agents, agentic manipulation, reinforcement learning, sim-to-real, ROS 2, MuJoCo.">
 </p>
 
 <p align="center">
