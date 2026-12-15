@@ -1,0 +1,25 @@
+{
+  "username": "Aachal-Sharma",
+  "name": "Aachal Sharma",
+  "accent": "#f5b14c",
+  "roles": ["Robotics researcher", "mobile manipulation", "agentic AI"],
+  "chips": ["CAIR, IIT Mandi", "Gazebo plugins"],
+  "headlines": [
+    "I build robots that see, plan and grasp.",
+    "Open source: Gazebo Harmonic plugins for ROS 2.",
+    "Interested in world models and VLMs for robots."
+  ],
+  "about": "M.Tech by Research student at CAIR, IIT Mandi. I work on mobile manipulation: vision-guided grasping, collision-aware arm planning with LLM agents, and predicting moving obstacles with world models. I also write open-source Gazebo Harmonic plugins.",
+  "now": "finishing my thesis and looking for PhD positions.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "Aachal Sharma", "url": "https://www.linkedin.com/in/https://www.linkedin.com/in/aachal-sharma-3622ba213//"},
+    {"kind": "github", "label": "GitHub", "handle": "@Aachal-Sharma", "url": "https://github.com/Aachal-Sharma"}
+  ],
+  "work_subtitle": "open-source robotics tools",
+  "projects": [
+    {"repo": "gz_ros_tts", "description": "ROS 2 text-to-speech plugin for Gazebo Harmonic.", "language": "C++", "language_color": "#f34b7d"},
+    {"repo": "gz_weather_system", "description": "Rain and snow simulation for Gazebo Harmonic worlds.", "language": "C++", "language_color": "#f34b7d"},
+    {"repo": "gz_sensor_monitor", "description": "Real-time sensor feedback inside Gazebo Harmonic.", "language": "C++", "language_color": "#f34b7d"},
+    {"repo": "agentic-microduck", "description": "Vision-language agent on Microduck's RL walking policy in MuJoCo.", "language": "Python", "language_color": "#3572A5"}
+  ]
+}
